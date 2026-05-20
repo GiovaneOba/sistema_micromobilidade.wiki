@@ -150,7 +150,6 @@
       <ul>
         <li>O Usuário aperta a opção de desbloquear veículo.</li>
         <li>O Sistema verifica se o tempo está dentro do timer.</li>
-        <li>O Sistema altera o status do veículo de Reservado para Desbloqueado.</li>
         <li>O Sistema exibe orientações para leitura do QR Code do veículo.</li>
       </ul>
     </td>
