@@ -1,7 +1,3 @@
-# Casos de Uso — Sistema de Micromobilidade
-
----
-
 # Usuário
 
 ---
