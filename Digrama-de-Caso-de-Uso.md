@@ -89,9 +89,8 @@
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
-        <li>O Usuário seleciona um veículo disponível no mapa.</li>
-        <li>O Sistema abre a tela de reserva.</li>
-        <li>O Usuário reserva o veículo.</li>
+        <li>O Usuário seleciona opção de reservar veículo nos detalhes.</li>
+        <li>O Sistema reserva o veículo.</li>
         <li>O Sistema inicia o timer de 5 minutos e gera botão de desbloqueio. </li>
         <li>O Usuário aperta a opção de desbloquear veículo.</li>
         <li>O Sistema verifica se o tempo está dentro do timer. [FS001] </li>
