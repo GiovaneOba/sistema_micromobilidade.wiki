@@ -92,7 +92,10 @@
         <li>O Usuário seleciona um veículo disponível no mapa.</li>
         <li>O Sistema abre a tela de reserva.</li>
         <li>O Usuário reserva o veículo.</li>
-        <li>O Sistema inicia o timer de 5 minutos e gera botão de desbloqueio. [FS001] [FS002]</li>
+        <li>O Sistema inicia o timer de 5 minutos e gera botão de desbloqueio. </li>
+        <li>O Usuário aperta a opção de desbloquear veículo.</li>
+        <li>O Sistema verifica se o tempo está dentro do timer. [FS001] </li>
+        <li>O Sistema exibe orientações para leitura do QR Code do veículo.</li>
         <li>O Usuário dirige-se ao veículo e escaneia o QR Code.</li>
         <li>O Sistema valida o QR Code.</li>
         <li>O Sistema desbloqueia o veículo e altera o status para Em Uso.</li>
@@ -129,34 +132,7 @@
   </tr>
 </table>
 
-### FS002 — Usuário aperta botão de desbloqueio
-
-<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
-  <tr>
-    <th style="width: 200px; text-align: left;">Identificação</th>
-    <td>FS002</td>
-  </tr>
-
-  <tr>
-    <th style="text-align: left;">Descrição Breve</th>
-    <td>
-      O usuário, estando dentro do tempo definido, decide realizar o desbloqueio do veículo.
-    </td>
-  </tr>
-
-  <tr>
-    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
-    <td>
-      <ul>
-        <li>O Usuário aperta a opção de desbloquear veículo.</li>
-        <li>O Sistema verifica se o tempo está dentro do timer.</li>
-        <li>O Sistema exibe orientações para leitura do QR Code do veículo.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-### FS003 — Veículo indisponível
+### FS002 — Veículo indisponível
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <tr>
