@@ -124,7 +124,6 @@
         <li>O Sistema notifica tempo expirado.</li>
         <li>O Sistema cancela a reserva.</li>
         <li>O Sistema libera o veículo para outros clientes.</li>
-        <li>O Sistema notifica o cliente sobre a expiração.</li>
       </ul>
     </td>
   </tr>
