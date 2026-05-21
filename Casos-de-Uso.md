@@ -97,10 +97,6 @@
         <li>O Sistema abre a tela de reserva.</li>
         <li>O Usuário reserva o veículo.</li>
         <li>O Sistema inicia o timer de 5 minutos e gera botão de desbloqueio. [FS001] [FS002]</li>
-        <li>O Usuário dirige-se ao veículo e escaneia o QR Code.</li>
-        <li>O Sistema valida o QR Code.</li>
-        <li>O Sistema desbloqueia o veículo e altera o status para Em Uso.</li>
-        <li>O Sistema registra o início da viagem.</li>
       </ul>
     </td>
   </tr>
@@ -155,6 +151,10 @@
         <li>O Sistema verifica se o tempo está dentro do timer.</li>
         <li>O Sistema altera o status do veículo de Reservado para Desbloqueado.</li>
         <li>O Sistema exibe orientações para leitura do QR Code do veículo.</li>
+        <li>O Usuário dirige-se ao veículo e escaneia o QR Code.</li>
+        <li>O Sistema valida o QR Code.</li>
+        <li>O Sistema desbloqueia o veículo e altera o status para Em Uso.</li>
+        <li>O Sistema registra o início da viagem.</li>
       </ul>
     </td>
   </tr>
