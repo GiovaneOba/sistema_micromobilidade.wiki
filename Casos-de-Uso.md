@@ -344,6 +344,7 @@
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
+        <li>O Usuario seleciona opção de efetuar pagamento.</li>
         <li>O Sistema calcula o valor da corrida.</li>
         <li>O Sistema verifica a quantidade de corridas realizadas pelo usuário e atribui automaticamente um pacote (Bronze, Prata ou Ouro).</li>
         <li>O Sistema aplica o desconto conforme o pacote.</li>
