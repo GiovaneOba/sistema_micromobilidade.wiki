@@ -351,6 +351,7 @@
         <li>Caso o usuário seja categoria Ouro, ele pode escolher entre desconto total na taxa de desbloqueio ou 50% de desconto na minutagem.</li>
         <li>O Sistema aplica desconto acadêmico de 20% no valor por minuto, se aplicável.</li>
         <li>O Sistema exibe o resumo da viagem e o valor total ao Usuário.</li>
+        <li>O Usuário confirma pagamento.</li>
         <li>O Sistema valida os dados com o sistema de Pagamento.</li>
         <li>O Pagamento processa a transação e retorna confirmação.</li>
         <li>O Sistema emite o recibo ao Usuário.</li>
