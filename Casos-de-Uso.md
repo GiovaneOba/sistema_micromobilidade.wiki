@@ -123,8 +123,7 @@
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
-        <li>O Sistema identifica experimento do timer de 5 minutos.</li>
-        <li>O Sistema verifica se o desbloqueio ocorreu durante o tempo; caso tenha ocorrido, o fluxo continua.</li>
+        <li>O Sistema identifica expiramento do timer de 5 minutos.</li>
         <li>O Sistema cancela a reserva.</li>
         <li>O Sistema libera o veículo para outros clientes.</li>
         <li>O Sistema notifica o cliente sobre a expiração.</li>
