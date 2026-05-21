@@ -313,8 +313,9 @@
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
+        <li>O usuario seleciona opção de realizar pagamento.</li>
         <li>O Sistema calcula o valor da corrida.</li>
-        <li>O Sistema verifica a quantidade de corridas realizadas pelo usuário e atribui automaticamente um pacote (Bronze, Prata ou Ouro).</li>
+        <li>O Sistema verifica no histórico (banco) a quantidade de corridas realizadas pelo usuário e atribui automaticamente um pacote (Bronze, Prata ou Ouro).</li>
         <li>O Sistema aplica o desconto conforme o pacote.</li>
         <li>Caso o usuário seja categoria Ouro, ele pode escolher entre desconto total na taxa de desbloqueio ou 50% de desconto na minutagem.</li>
         <li>O Sistema aplica desconto acadêmico de 20% no valor por minuto, se aplicável.</li>
