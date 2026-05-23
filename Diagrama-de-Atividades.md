@@ -1,5 +1,3 @@
-# Diagrama de Atividades
-
 ## UC_01 - Localizar Veículos
 <img width="571" height="871" alt="UC01_Diagrama_Atividade drawio" src="https://github.com/user-attachments/assets/9983f11a-633c-4748-a751-970ad6715452" />
 
