@@ -349,6 +349,7 @@
         <li>O Usuario seleciona opção de efetuar pagamento.</li>
         <li>O Sistema calcula o valor da corrida.</li>
         <li>O Sistema verifica a quantidade de corridas realizadas pelo usuário e atribui automaticamente um pacote (Bronze, Prata ou Ouro).</li>
+            * Para os usuarios com menos de 5 corridas não sera atribuido nenhum pacote, caso o usuario tenha 5-10 corridas ele recebe o pacote bronze, caso tenha 11-15 corridas ele recebe o pacote Prata e caso tenha mais que 16 corridas ele recebe o pacote ouro.
         <li>O Sistema aplica o desconto conforme o pacote.</li>
         <li>Caso o usuário seja categoria Ouro, ele pode escolher entre desconto total na taxa de desbloqueio ou 50% de desconto na minutagem.</li>
         <li>O Sistema aplica desconto acadêmico de 20% no valor por minuto, se aplicável.</li>
