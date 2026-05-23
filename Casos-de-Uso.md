@@ -1,5 +1,7 @@
 # Casos de Uso — Sistema de Micromobilidade
 
+<img width="714" height="917" alt="CDU_Micromobilidade_v7-CDU_Micromobilidade drawio" src="https://github.com/user-attachments/assets/3fcf4a0a-0e3d-46d8-897e-373f331d5672" />
+
 ---
 
 # Usuário
